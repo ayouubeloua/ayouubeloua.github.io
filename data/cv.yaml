@@ -1,0 +1,126 @@
+# Contenu de la version française. La version anglaise est dans cv_en.yaml : penser à modifier les deux.
+# Les paragraphes et les puces acceptent le Markdown simple : **gras**, *italique*, [lien](https://...)
+
+profil:
+  nom: Ayoub Beloua
+  poste: Senior Data Engineer
+  accroche: Je conçois et industrialise des services Big Data.
+  resume: Scala · Python · Bash · Spark. Systèmes distribués, programmation fonctionnelle.
+  lieu: Région toulousaine, France
+  # Liens communs aux deux langues. Un champ vide masque le bouton correspondant.
+  email: beloua0ayoub@gmail.com
+  telephone: ""   # ex. +33 6 12 34 56 78 (visible par tous une fois le site en ligne)
+  github: https://github.com/ayouubeloua
+  linkedin: https://www.linkedin.com/in/ayoub-b-465ab0156/
+  medium: https://medium.com/@beloua0ayoub
+  cv: ""       # ex. cv.pdf, à placer dans le dossier static/
+
+apropos:
+  - Je suis Senior Data Engineer, avec 6 ans d'expérience dans la conception de pipelines d'ingestion, de services Big Data et des outils qui permettent aux équipes métiers de travailler avec leurs données. Je développe en **Scala**, **Python** et **Bash** (parfois en **Java**), surtout avec **Spark** et l'écosystème **Hadoop**, et je m'intéresse de près aux systèmes distribués et à la programmation fonctionnelle.
+  - "J'ai travaillé pour **La Banque Postale**, **BNP Paribas Personal Finance**, **EDF**, **Airbus** et **Accos Urssaf** : industrialiser des flux, optimiser des traitements et faire migrer des plateformes Hadoop vers CDP ou le cloud. Aujourd'hui Lead Data Engineer chez Sopra Steria, je pilote techniquement la migration **HDP → CDP** de **La Banque Postale**. Sur cette mission, j'accompagne aussi un développeur dans sa montée en compétence sur le Big Data."
+
+experiences:
+  - entreprise: Sopra Steria
+    poste: Lead Data Engineer
+    periode: Mars 2023 – Aujourd'hui
+    lieu: Toulouse
+    missions:
+      - client: La Banque Postale
+        periode: Depuis avril 2025
+        points:
+          - Responsable de l'outillage Big Data mutualisé utilisé par les équipes métiers.
+          - Conception et évolution des services Big Data afin d'industrialiser la manipulation des données.
+          - Pilotage technique de la migration **HDP → CDP**.
+          - Restructuration et urbanisation des outils.
+          - Mentorat technique et accompagnement d'un développeur en reconversion vers le Big Data.
+        stack: [Hadoop, Spark, Hive, Scala, Python, Bash, Git, Splunk, Impala, Agile]
+      - client: BNP Paribas Personal Finance
+        periode: Juin 2023 – Mars 2025
+        points:
+          - Développement de pipelines d'ingestion optimisés pour améliorer la performance des traitements.
+          - Déploiement de services Big Data industrialisés au sein du DataHub.
+          - Participation active à la migration stratégique **HDP → Cloud IBM**.
+          - Support technique et montée en compétence des équipes sur les nouvelles solutions Data.
+        stack: [Hadoop, Spark, Hive, Scala, Bash, Oozie, Jenkins, Git, IBM DMZR, Airflow]
+
+  - entreprise: Devoteam
+    poste: Data Engineer
+    periode: Août 2022 – Mars 2023
+    lieu: Toulouse
+    missions:
+      - client: EDF
+        points:
+          - Conception et exploitation de pipelines d'ingestion sur HDFS.
+          - Intégration de flux issus d'API internes et industrialisation des traitements associés.
+          - Optimisation de la couche d'exposition des données via le développement et la maintenance de vues Hive.
+        stack: [Hadoop, Spark, Hive, Kafka, Scala, Bash, Jenkins, Git, Agile]
+
+  - entreprise: Capgemini Technology Services
+    poste: Data Engineer
+    periode: Mai 2021 – Juillet 2022
+    lieu: Toulouse
+    missions:
+      - client: Airbus
+        points:
+          - Développement des transformations Data Products dans un environnement Big Data.
+          - Maintenance des flux de données (manufacturing et customer services).
+          - Gestion des incidents sur l'environnement de production.
+        stack: [Palantir, Python, PySpark, Java, SQL, SAFe]
+      - client: Accos Urssaf
+        points:
+          - Intégration et traitement des fichiers XML issus des Déclarations Sociales Nominatives (DSN).
+          - Mise en œuvre de traitements de dédoublonnage et production des états de rapprochement.
+          - Industrialisation des exports batch vers Hive pour l'alimentation du système décisionnel.
+        stack: [Hadoop, MapReduce, Bash, Git, Java, Agile]
+
+  - entreprise: Business & Decision
+    poste: Stagiaire Data Engineer
+    periode: Juillet 2020 – Décembre 2020
+    lieu: Lille
+    missions:
+      - client: Orange
+
+  - entreprise: Berexia Consulting
+    poste: Stagiaire Data Engineer
+    periode: Février 2019 – Juillet 2019
+    lieu: Casablanca, Maroc
+    missions:
+      - client: La Banque Populaire
+
+competences:
+  - titre: Langages
+    items: [Scala, Python, Bash, SQL, Java]
+  - titre: Big Data
+    items: [Apache Spark, PySpark, Hadoop, MapReduce, Hive, Impala, Kafka]
+  - titre: CI/CD & Orchestration
+    items: [Git, Jenkins, Apache Airflow, Oozie]
+  - titre: Plateformes & Cloud
+    items: [Cloudera, Palantir, Google Cloud Platform]
+  - titre: Architecture data
+    items: [Conception de services Big Data, Industrialisation des flux]
+  - titre: Supervision
+    items: [Splunk]
+  - titre: Méthodes
+    items: [Agile, SAFe]
+
+formation:
+  - titre: Master 2 Systèmes d'Information et Aide à la Décision
+    lieu: Université de Lille, France
+    periode: 2019 – 2020
+  - titre: Diplôme d'Ingénieur d'État en Données
+    lieu: École des Sciences de l'Information, Rabat, Maroc
+    periode: 2016 – 2019
+  - titre: Classes préparatoires aux grandes écoles d'ingénieurs, option PSI
+    lieu: Lycée Omar Ibn Al Khattab, Meknès, Maroc
+    periode: 2014 – 2016
+
+# Ajouter "lien: https://..." pour rendre une certification cliquable
+certifications:
+  - titre: Certified SAFe® 5 Practitioner
+    organisme: Credly
+  - titre: Modernizing Data Lakes and Data Warehouses with GCP
+    organisme: Google Cloud
+  - titre: GCP Big Data and Machine Learning
+    organisme: Google Cloud
+
+loisirs: [Cyclisme, Voyages, Football]

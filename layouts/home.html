@@ -1,0 +1,108 @@
+{{- define "main" }}
+{{- $cv := cond (eq site.Language.Lang "en") hugo.Data.cv_en hugo.Data.cv }}
+{{- $p := $cv.profil }}
+{{- $contact := hugo.Data.cv.profil }}
+<div class="cv">
+  <header class="cv-hero">
+    <p class="cv-role">{{ $p.poste }}</p>
+    <h1 class="cv-name">{{ $p.nom }}</h1>
+    <p class="cv-pitch">{{ $p.accroche }}</p>
+    <p class="cv-intro">{{ $p.resume }}</p>
+    <p class="cv-place">{{ $p.lieu }}</p>
+    <ul class="cv-links">
+      {{- with $contact.email }}<li><a href="mailto:{{ . }}">{{ partial "svg.html" (dict "name" "email") }}{{ i18n "cv_email" }}</a></li>{{ end }}
+      {{- with $contact.telephone }}<li><a href="tel:{{ replace . " " "" }}">{{ partial "svg.html" (dict "name" "phone") }}{{ . }}</a></li>{{ end }}
+      {{- range slice "GitHub" "LinkedIn" "Medium" }}
+      {{- $name := . }}
+      {{- with index $contact (lower $name) }}<li><a href="{{ . }}" target="_blank" rel="me noopener noreferrer">{{ partial "svg.html" (dict "name" $name) }}{{ $name }}</a></li>{{ end }}
+      {{- end }}
+      {{- with $contact.cv }}<li><a href="{{ . | relURL }}" download>{{ i18n "cv_download" }}</a></li>{{ end }}
+    </ul>
+  </header>
+
+  <section id="a-propos" class="cv-section">
+    <h2>{{ i18n "cv_about" }}</h2>
+    {{- range $cv.apropos }}
+    <p class="cv-text">{{ . | markdownify }}</p>
+    {{- end }}
+  </section>
+
+  <section id="experiences" class="cv-section">
+    <h2>{{ i18n "cv_experience" }}</h2>
+    <ol class="cv-timeline">
+      {{- range $cv.experiences }}
+      <li class="cv-job">
+        <div class="cv-row">
+          <h3>{{ .entreprise }}</h3>
+          <span class="cv-date">{{ .periode }}</span>
+        </div>
+        <p class="cv-job-role">{{ .poste }}, {{ .lieu }}</p>
+        {{- range .missions }}
+        <div class="cv-mission">
+          <div class="cv-row">
+            <h4>{{ i18n "cv_mission" }} {{ .client }}</h4>
+            {{- with .periode }}<span class="cv-date">{{ . }}</span>{{ end }}
+          </div>
+          {{- with .points }}
+          <ul class="cv-points">
+            {{- range . }}<li>{{ . | markdownify }}</li>{{ end }}
+          </ul>
+          {{- end }}
+          {{- with .stack }}
+          <ul class="cv-tags" aria-label="Technologies">
+            {{- range . }}<li>{{ . }}</li>{{ end }}
+          </ul>
+          {{- end }}
+        </div>
+        {{- end }}
+      </li>
+      {{- end }}
+    </ol>
+  </section>
+
+  <section id="competences" class="cv-section">
+    <h2>{{ i18n "cv_skills" }}</h2>
+    <div class="cv-skills">
+      {{- range $cv.competences }}
+      <div class="cv-skill">
+        <h3>{{ .titre }}</h3>
+        <ul>
+          {{- range .items }}<li>{{ . }}</li>{{ end }}
+        </ul>
+      </div>
+      {{- end }}
+    </div>
+  </section>
+
+  <section id="formation" class="cv-section">
+    <h2>{{ i18n "cv_education" }}</h2>
+    <ul class="cv-lines">
+      {{- range $cv.formation }}
+      <li>
+        <div><strong>{{ .titre }}</strong><span>{{ .lieu }}</span></div>
+        <span class="cv-date">{{ .periode }}</span>
+      </li>
+      {{- end }}
+    </ul>
+  </section>
+
+  <section id="certifications" class="cv-section">
+    <h2>{{ i18n "cv_certifications" }}</h2>
+    <ul class="cv-lines">
+      {{- range $cv.certifications }}
+      <li>
+        <div><strong>{{ if .lien }}<a href="{{ .lien }}" target="_blank" rel="noopener noreferrer">{{ .titre }}</a>{{ else }}{{ .titre }}{{ end }}</strong></div>
+        <span class="cv-date">{{ .organisme }}</span>
+      </li>
+      {{- end }}
+    </ul>
+  </section>
+
+  {{- with $cv.loisirs }}
+  <section id="loisirs" class="cv-section">
+    <h2>{{ i18n "cv_interests" }}</h2>
+    <p class="cv-text">{{ delimit . ", " }}</p>
+  </section>
+  {{- end }}
+</div>
+{{- end }}

@@ -1,0 +1,65 @@
+# Adresse publique du site (à changer en cas de nom de domaine personnel)
+baseURL = "https://ayouubeloua.github.io/"
+title = "Ayoub Beloua"
+theme = "PaperMod"
+defaultContentLanguage = "fr"
+enableRobotsTXT = true
+# Pas de blog pour l'instant : retirer cette ligne pour activer les tags et le flux RSS
+disableKinds = ["taxonomy", "term", "rss"]
+
+[languages.fr]
+  locale = "fr-FR"
+  label = "Français"
+  weight = 1
+  [languages.fr.params]
+    description = "Ayoub Beloua, Senior Data Engineer en région toulousaine. Scala, Python, Bash, Spark, systèmes distribués et programmation fonctionnelle."
+  [[languages.fr.menus.main]]
+    name = "Expériences"
+    url = "#experiences"
+    weight = 10
+  [[languages.fr.menus.main]]
+    name = "Compétences"
+    url = "#competences"
+    weight = 20
+  [[languages.fr.menus.main]]
+    name = "Formation"
+    url = "#formation"
+    weight = 30
+
+[languages.en]
+  locale = "en-GB"
+  label = "English"
+  weight = 2
+  [languages.en.params]
+    description = "Ayoub Beloua, Senior Data Engineer in the Toulouse area, France. Scala, Python, Bash, Spark, distributed systems and functional programming."
+  [[languages.en.menus.main]]
+    name = "Experience"
+    url = "#experiences"
+    weight = 10
+  [[languages.en.menus.main]]
+    name = "Skills"
+    url = "#competences"
+    weight = 20
+  [[languages.en.menus.main]]
+    name = "Education"
+    url = "#formation"
+    weight = 30
+
+[outputs]
+  home = ["html"]
+
+[params]
+  author = "Ayoub Beloua"
+  defaultTheme = "auto"
+  displayFullLangName = true # sélecteur de langue : "English" plutôt que "En"
+
+  [params.assets]
+    favicon = "favicon.ico"
+    favicon16x16 = "favicon-16x16.png"
+    favicon32x32 = "favicon-32x32.png"
+    apple_touch_icon = "apple-touch-icon.png"
+    theme_color = "#1d4ed8"
+
+  [params.schema]
+    publisherType = "Person"
+    sameAs = ["https://www.linkedin.com/in/ayoub-b-465ab0156/"]

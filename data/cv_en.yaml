@@ -1,0 +1,118 @@
+# Contenu de la version anglaise. La version française est dans cv.yaml : penser à modifier les deux.
+# Les liens de contact (email, linkedin, github, cv) sont lus dans cv.yaml.
+
+profil:
+  nom: Ayoub Beloua
+  poste: Senior Data Engineer
+  accroche: I design and industrialise Big Data services.
+  resume: Scala · Python · Bash · Spark. Distributed systems, functional programming.
+  lieu: Toulouse area, France
+
+apropos:
+  - I'm a Senior Data Engineer with 6 years' experience building ingestion pipelines, Big Data services and the tooling that lets business teams work with their data. I write **Scala**, **Python** and **Bash** (sometimes **Java**), mostly with **Spark** and the **Hadoop** ecosystem, and I have a strong interest in distributed systems and functional programming.
+  - "I've worked for **La Banque Postale**, **BNP Paribas Personal Finance**, **EDF**, **Airbus** and **Accos Urssaf**: industrialising data flows, optimising processing and migrating Hadoop platforms to CDP or the cloud. Now a Lead Data Engineer at Sopra Steria, I'm the technical lead for **La Banque Postale**'s **HDP → CDP** migration. On this project, I'm also helping a developer build their Big Data skills."
+
+experiences:
+  - entreprise: Sopra Steria
+    poste: Lead Data Engineer
+    periode: March 2023 – Present
+    lieu: Toulouse
+    missions:
+      - client: La Banque Postale
+        periode: Since April 2025
+        points:
+          - Own the shared Big Data tooling used by the business teams.
+          - Design and evolve Big Data services to industrialise data handling.
+          - Technical lead for the **HDP → CDP** migration.
+          - Restructure and rationalise the tooling landscape.
+          - Mentor and support a developer retraining in Big Data.
+        stack: [Hadoop, Spark, Hive, Scala, Python, Bash, Git, Splunk, Impala, Agile]
+      - client: BNP Paribas Personal Finance
+        periode: June 2023 – March 2025
+        points:
+          - Developed optimised ingestion pipelines to improve processing performance.
+          - Deployed industrialised Big Data services within the DataHub.
+          - Took an active part in the strategic **HDP → IBM Cloud** migration.
+          - Provided technical support and upskilled teams on the new data solutions.
+        stack: [Hadoop, Spark, Hive, Scala, Bash, Oozie, Jenkins, Git, IBM DMZR, Airflow]
+
+  - entreprise: Devoteam
+    poste: Data Engineer
+    periode: August 2022 – March 2023
+    lieu: Toulouse
+    missions:
+      - client: EDF
+        points:
+          - Designed and operated ingestion pipelines on HDFS.
+          - Integrated data feeds from internal APIs and industrialised the related processing.
+          - Optimised the data exposure layer by developing and maintaining Hive views.
+        stack: [Hadoop, Spark, Hive, Kafka, Scala, Bash, Jenkins, Git, Agile]
+
+  - entreprise: Capgemini Technology Services
+    poste: Data Engineer
+    periode: May 2021 – July 2022
+    lieu: Toulouse
+    missions:
+      - client: Airbus
+        points:
+          - Developed Data Product transformations in a Big Data environment.
+          - Maintained data flows (manufacturing and customer services).
+          - Handled incidents in the production environment.
+        stack: [Palantir, Python, PySpark, Java, SQL, SAFe]
+      - client: Accos Urssaf
+        points:
+          - Integrated and processed XML files from French payroll and social security declarations (DSN).
+          - Implemented deduplication and produced reconciliation reports.
+          - Industrialised batch exports to Hive to feed the decision-support system.
+        stack: [Hadoop, MapReduce, Bash, Git, Java, Agile]
+
+  - entreprise: Business & Decision
+    poste: Data Engineer Intern
+    periode: July 2020 – December 2020
+    lieu: Lille
+    missions:
+      - client: Orange
+
+  - entreprise: Berexia Consulting
+    poste: Data Engineer Intern
+    periode: February 2019 – July 2019
+    lieu: Casablanca, Morocco
+    missions:
+      - client: La Banque Populaire
+
+competences:
+  - titre: Programming
+    items: [Scala, Python, Bash, SQL, Java]
+  - titre: Big Data
+    items: [Apache Spark, PySpark, Hadoop, MapReduce, Hive, Impala, Kafka]
+  - titre: CI/CD & Orchestration
+    items: [Git, Jenkins, Apache Airflow, Oozie]
+  - titre: Platforms & Cloud
+    items: [Cloudera, Palantir, Google Cloud Platform]
+  - titre: Data architecture
+    items: [Big Data service design, Data flow industrialisation]
+  - titre: Monitoring
+    items: [Splunk]
+  - titre: Ways of working
+    items: [Agile, SAFe]
+
+formation:
+  - titre: Master's degree (M2) in Information Systems and Decision Support
+    lieu: University of Lille, France
+    periode: 2019 – 2020
+  - titre: State Engineering Degree in Data
+    lieu: School of Information Sciences (ESI), Rabat, Morocco
+    periode: 2016 – 2019
+  - titre: Preparatory classes for engineering schools, Physics and Engineering track (PSI)
+    lieu: Omar Ibn Al Khattab High School, Meknes, Morocco
+    periode: 2014 – 2016
+
+certifications:
+  - titre: Certified SAFe® 5 Practitioner
+    organisme: Credly
+  - titre: Modernizing Data Lakes and Data Warehouses with GCP
+    organisme: Google Cloud
+  - titre: GCP Big Data and Machine Learning
+    organisme: Google Cloud
+
+loisirs: [Cycling, Travel, Football]
