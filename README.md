@@ -58,7 +58,7 @@ Tout ce qui est publié est public, y compris le téléphone et l'e-mail inscrit
 
 ## Mettre en ligne
 
-Le site est publié sur https://ayouubeloua.github.io par GitHub Pages. Chaque envoi sur la branche `main` le met à jour automatiquement (voir `.github/workflows/deploy.yml`) :
+Le site est publié sur https://ayoubbeloua.dev par GitHub Pages. Chaque envoi sur la branche `main` le met à jour automatiquement (voir `.github/workflows/deploy.yml`) :
 
 ```powershell
 git add .

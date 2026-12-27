@@ -1,5 +1,5 @@
-# Adresse publique du site (à changer en cas de nom de domaine personnel)
-baseURL = "https://ayouubeloua.github.io/"
+# Adresse publique du site (domaine géré chez Cloudflare, déclaré dans Settings > Pages sur GitHub)
+baseURL = "https://ayoubbeloua.dev/"
 title = "Ayoub Beloua"
 theme = "PaperMod"
 defaultContentLanguage = "fr"
